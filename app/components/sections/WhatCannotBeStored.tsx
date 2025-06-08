@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import { Button } from "../ui/Button";
 import { SubTitle } from "../ui/SubTitle";
 
@@ -51,7 +52,7 @@ export function WhatCannotBeStored() {
         </div>
 
         <div className="mt-8">
-          <Button label="Solicitar Orçamento" href="/" color="green" />
+          <Button label="Solicitar Orçamento" href="/" color="green" icon={<ArrowRight />} />
         </div>
 
       </div>
