@@ -3,6 +3,7 @@ import { BenefitsSection } from "./components/sections/BenefitsSection";
 import { CalculateYourSpace } from "./components/sections/CalculateYourSpace";
 import { DifferencesSection } from "./components/sections/DifferencesSection";
 import { VideoSection } from "./components/sections/VideoSection";
+import { WhatCanBeStored } from "./components/sections/WhatCanBeStoredSection";
 import { WhatIsItForSection } from "./components/sections/WhatIsItForSection";
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
         <WhatIsItForSection />
         <DifferencesSection />
         <CalculateYourSpace />
+        <WhatCanBeStored />
       </main>
     </div>
   );
