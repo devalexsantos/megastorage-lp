@@ -1,4 +1,3 @@
-import { Button } from "../ui/Button";
 import { SubTitle } from "../ui/SubTitle";
 
 export function WhatCanBeStored() {
@@ -29,7 +28,7 @@ export function WhatCanBeStored() {
 
   return (
     <section className="w-full bg-white">
-      <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
+      <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 pt-16 pb-0 px-6">
         <h1 className="text-4xl font-bold text-center text-base">
           O que <span className="text-primary-900">pode</span> ser armazenado em um Self Storage?
         </h1>
@@ -44,11 +43,6 @@ export function WhatCanBeStored() {
             </div>
           ))}
         </div>
-
-        <div className="mt-8">
-          <Button label="Solicitar Orçamento" href="/" color="green" />
-        </div>
-
       </div>
     </section>
   )
