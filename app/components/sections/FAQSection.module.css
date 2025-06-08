@@ -1,0 +1,18 @@
+.AccordionTrigger {
+  background-color: white;
+  color: var(--color-base);
+}
+
+.AccordionTrigger[data-state="open"] {
+  background-color: var(--color-primary-700);
+  color: white;
+}
+
+.AccordionTrigger[data-state="closed"]>.AccordionChevron {
+  color: var(--color-primary-900);
+}
+
+.AccordionTrigger[data-state="open"]>.AccordionChevron {
+  transform: rotate(90deg);
+  color: white;
+}
