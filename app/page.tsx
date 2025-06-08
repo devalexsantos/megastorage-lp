@@ -2,6 +2,7 @@ import { Header } from "./components/Header";
 import { BenefitsSection } from "./components/sections/BenefitsSection";
 import { CalculateYourSpace } from "./components/sections/CalculateYourSpace";
 import { DifferencesSection } from "./components/sections/DifferencesSection";
+import { GallerySection } from "./components/sections/GallerySection";
 import { VideoSection } from "./components/sections/VideoSection";
 import { WhatCanBeStored } from "./components/sections/WhatCanBeStoredSection";
 import { WhatCannotBeStored } from "./components/sections/WhatCannotBeStored";
@@ -19,6 +20,7 @@ export default function Home() {
         <CalculateYourSpace />
         <WhatCanBeStored />
         <WhatCannotBeStored />
+        <GallerySection />
       </main>
     </div>
   );
