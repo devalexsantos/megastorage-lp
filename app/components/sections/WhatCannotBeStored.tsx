@@ -34,7 +34,7 @@ export function WhatCannotBeStored() {
 
 
   return (
-    <section className="w-full bg-white">
+    <section className="w-full bg-white text-base">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <h1 className="text-4xl font-bold text-center text-base">
           O que <span className="text-primary-900">não pode</span> ser armazenado em um Self Storage?
