@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 export function BenefitsSection() {
   return (
-    <section className="w-full bg-foreground">
+    <section id="beneficios" className="w-full bg-foreground">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Benefícios</Title>
         <SubTitle>Veja como é simples!</SubTitle>

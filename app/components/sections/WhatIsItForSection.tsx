@@ -1,7 +1,8 @@
 import { SubTitle } from "../ui/SubTitle";
 import { Title } from "../ui/Title";
 import { Button } from "../ui/Button";
-import { ArrowRight, Layers, Paintbrush, RefreshCw, ShoppingBag, ShoppingCart, Warehouse } from "lucide-react";
+import { Layers, Paintbrush, RefreshCw, ShoppingBag, ShoppingCart, Warehouse } from "lucide-react";
+import { WhatsAppIcon } from "../icons/WhatsAppIcon";
 
 export function WhatIsItForSection() {
 
@@ -41,7 +42,7 @@ export function WhatIsItForSection() {
 
 
   return (
-    <section className="w-full bg-white">
+    <section id="vantagens" className="w-full bg-white">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Para quem serve</Title>
         <SubTitle>Ideal para o que você precisa!</SubTitle>
@@ -59,7 +60,9 @@ export function WhatIsItForSection() {
         </div>
 
         <div className="mt-10">
-          <Button label="Solicitar Orçamento" href="/" color="green" icon={<ArrowRight />} />
+          <Button label="Solicitar Orçamento" href="/" color="green"
+            icon={<WhatsAppIcon className="w-6 h-6 text-white" />}
+          />
         </div>
       </div>
     </section>

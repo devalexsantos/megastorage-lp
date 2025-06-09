@@ -72,9 +72,9 @@ export function FAQSection() {
 
 
   return (
-    <section className="w-full bg-foreground">
+    <section id="duvidas" className="w-full bg-foreground">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
-        <Title>Perguntas Frequents</Title>
+        <Title>Perguntas Frequentes</Title>
 
         <Accordion.Root
           className="w-full space-y-2"

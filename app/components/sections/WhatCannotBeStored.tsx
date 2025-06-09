@@ -1,6 +1,6 @@
-import { ArrowRight } from "lucide-react";
 import { Button } from "../ui/Button";
 import { SubTitle } from "../ui/SubTitle";
+import { WhatsAppIcon } from "../icons/WhatsAppIcon";
 
 export function WhatCannotBeStored() {
 
@@ -52,7 +52,9 @@ export function WhatCannotBeStored() {
         </div>
 
         <div className="mt-8">
-          <Button label="Solicitar Orçamento" href="/" color="green" icon={<ArrowRight />} />
+          <Button label="Solicitar Orçamento" href="/" color="green"
+            icon={<WhatsAppIcon className="w-6 h-6 text-white" />}
+          />
         </div>
 
       </div>

@@ -1,3 +1,4 @@
+import Carousel from "./components/Carousel/Carousel";
 import { BenefitsSection } from "./components/sections/BenefitsSection";
 import { CalculateYourSpace } from "./components/sections/CalculateYourSpace";
 import { DifferencesSection } from "./components/sections/DifferencesSection";
@@ -11,6 +12,9 @@ import { WhatIsItForSection } from "./components/sections/WhatIsItForSection";
 export default function Home() {
   return (
     <main className="w-full flex flex-col">
+      <div className="mt-20">
+        <Carousel />
+      </div>
       <VideoSection />
       <BenefitsSection />
       <WhatIsItForSection />

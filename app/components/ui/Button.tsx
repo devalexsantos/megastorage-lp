@@ -7,10 +7,11 @@ interface ButtonProps {
   disabled?: boolean;
   color?: 'primary' | 'green' | 'white'
   icon?: React.ReactNode;
+  target?: string;
 }
 
 
-export function Button({ label, href, onClick, disabled = false, color = 'primary', icon }: ButtonProps) {
+export function Button({ label, href, onClick, disabled = false, color = 'primary', icon, target }: ButtonProps) {
   const baseStyles = "px-5 py-3 rounded transition-colors duration-300 inline-flex items-center gap-2";
   const colorStyles = {
     primary: "bg-primary-900 text-white hover:bg-primary-700",
@@ -22,7 +23,9 @@ export function Button({ label, href, onClick, disabled = false, color = 'primar
 
   if (href) {
     return (
-      <a href={href} className={buttonStyles} onClick={onClick}>
+      <a href={href}
+        target={target}
+        className={buttonStyles} onClick={onClick}>
         {label}
         {icon && <span className="ml-2">{icon}</span>}
       </a>

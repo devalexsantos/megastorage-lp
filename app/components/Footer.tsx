@@ -9,7 +9,7 @@ export function Footer() {
   const year = date.getFullYear();
 
   return (
-    <footer className="w-full bg-primary-900 text-white flex flex-col">
+    <footer id="contato" className="w-full bg-primary-900 text-white flex flex-col">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <h1 className="text-4xl font-bold text-white text-base text-center">
           Como podemos te ajudar?

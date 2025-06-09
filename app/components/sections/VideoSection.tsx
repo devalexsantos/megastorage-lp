@@ -5,7 +5,7 @@ import { Button } from "../ui/Button";
 
 export function VideoSection() {
   return (
-    <section className="w-full flex flex-col justify-center items-center gap-4 py-16 px-4">
+    <section id="como-funciona" className="w-full flex flex-col justify-center items-center gap-4 py-16 px-4">
       <Title>O melhor Self Storage em Salvador!</Title>
       <SubTitle>Assista o vídeo abaixo e veja como funciona</SubTitle>
       <iframe
