@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Carousel from './Carousel/Carousel';
+import { SolutionsDropdown } from './SolutionsDropdown';
 
 export function Header() {
 
@@ -14,7 +15,7 @@ export function Header() {
               <ul className="flex items-center justify-end gap-3 text-primary-900">
                 <li>Sobre Nós</li>
                 <li>Como Funciona?</li>
-                <li>Solução</li>
+                <li><SolutionsDropdown /></li>
                 <li>Calcular Espaço</li>
                 <li>Dúvidas</li>
                 <li>Contato</li>
