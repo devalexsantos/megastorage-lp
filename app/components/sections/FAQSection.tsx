@@ -97,7 +97,7 @@ export function FAQSection() {
         </Accordion.Root>
 
         <div className="mt-8">
-          <Button label="Calcular Espaço" href="/" icon={<Calculator />} />
+          <Button label="Calcular Espaço" href="/calculadora" icon={<Calculator />} />
         </div>
       </div>
     </section>

@@ -17,7 +17,7 @@ export function CalculateYourSpace() {
             </p>
 
             <div>
-              <Button label="Calcular Espaço" href="/" color="white" icon={<Calculator />} />
+              <Button label="Calcular Espaço" href="/calculadora" color="white" icon={<Calculator />} />
             </div>
           </div>
         </div>

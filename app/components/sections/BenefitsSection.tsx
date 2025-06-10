@@ -38,7 +38,7 @@ export function BenefitsSection() {
         </div>
 
         <div className="mt-10">
-          <Button label="Calcular Espaço" href="/" icon={<ArrowRight />} />
+          <Button label="Calcular Espaço" href="/calculadora" icon={<ArrowRight />} />
         </div>
       </div>
     </section>

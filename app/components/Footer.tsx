@@ -20,17 +20,18 @@ export function Footer() {
         <div className="w-full flex flex-col md:flex-row items-center justify-center gap-8">
           <Link
             href="https://api.whatsapp.com/send?phone=557199643380&text=Ol%C3%A1%2C%20desejo%20reserver%20meu%20espa%C3%A7o!"
+            target="_blank"
             className="flex flex-col gap-3 cursor-pointer items-center"
           >
             <WhatsAppIcon className="w-16 h-16 text-white" />
             <span className="font-semibold">(71) 99964-3380</span>
           </Link>
           <Link
-            href="https://api.whatsapp.com/send?phone=557199643380&text=Ol%C3%A1%2C%20desejo%20reserver%20meu%20espa%C3%A7o!"
+            href="mailto:contato@megastorage.com.br"
             className="flex flex-col gap-3 cursor-pointer items-center"
           >
             <Mail className="w-16 h-16 text-white" />
-            <span className="font-semibold">(71) 99964-3380</span>
+            <span className="font-semibold">contato@megastorage.com.br</span>
           </Link>
         </div>
       </div>

@@ -60,7 +60,10 @@ export function WhatIsItForSection() {
         </div>
 
         <div className="mt-10">
-          <Button label="Solicitar Orçamento" href="/" color="green"
+          <Button label="Solicitar Orçamento"
+            href="https://api.whatsapp.com/send?phone=557199643380&text=Ol%C3%A1%2C%20desejo%20reserver%20meu%20espa%C3%A7o!"
+            target="_blank"
+            color="green"
             icon={<WhatsAppIcon className="w-6 h-6 text-white" />}
           />
         </div>

@@ -37,7 +37,7 @@ export function VideoSection() {
         </div>
       </div>
       <div className="mt-6">
-        <Button href="/" label="Calcular Espaço" icon={<ArrowRight />} />
+        <Button href="/calculadora" label="Calcular Espaço" icon={<ArrowRight />} />
       </div>
     </section>
   )

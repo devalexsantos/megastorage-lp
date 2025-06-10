@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { SolutionsDropdown } from './SolutionsDropdown';
+import { MobileNav } from './MobileNav';
 
 export function Navigator() {
   return (
@@ -13,14 +14,16 @@ export function Navigator() {
 
           <nav className="hidden md:flex w-full justify-end">
             <ul className="flex items-center justify-end gap-3 text-primary-900">
-              <li>Sobre Nós</li>
               <li><Link href="/#como-funciona">Como Funciona?</Link></li>
               <li><SolutionsDropdown /></li>
               <li><Link href="/calculadora">Calcular Espaço</Link></li>
               <li><Link href="/#duvidas">Dúvidas</Link></li>
-              <li><Link href="/#contato">Contato</Link></li>
+              <li><Link href="#contato">Contato</Link></li>
             </ul>
           </nav>
+          <div className="flex items-center md:hidden">
+            <MobileNav />
+          </div>
         </div>
       </div>
     </div>

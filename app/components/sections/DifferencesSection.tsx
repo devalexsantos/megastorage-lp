@@ -50,7 +50,7 @@ export function DifferencesSection() {
         </div>
 
         <div className="mt-8">
-          <Button label="Reservar meu espaço agora!" href="/" icon={<ArrowRight />} />
+          <Button label="Reservar meu espaço agora!" href="#contato" icon={<ArrowRight />} />
         </div>
       </div>
     </section>
