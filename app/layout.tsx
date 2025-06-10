@@ -11,7 +11,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Mega Storagte",
+  title: "Mega Storage",
   description: "Self Storage em Salvador",
 };
 
