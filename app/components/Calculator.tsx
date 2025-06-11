@@ -152,7 +152,7 @@ export function Calculator() {
 
       {formSubmited && (
         <>
-          <div className="flex flex-col gap-8">
+          <div className="flex flex-col gap-8 text-base">
             {/** Sala **/}
             <div className="flex flex-col gap-12 w-full p-4 border border-primary-900 rounded-lg">
               <div className="flex items-center justify-between">
