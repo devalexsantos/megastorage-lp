@@ -565,7 +565,7 @@ export function Calculator() {
               Você precisará de:
             </h2>
             <span className="text-4xl font-bold text-white text-center">
-              {totalSize.toFixed(2)} m³
+              {totalSize.toFixed(2)} m²
             </span>
             <Button
               label="Solicitar Orçamento"
