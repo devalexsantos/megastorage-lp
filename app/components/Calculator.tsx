@@ -60,6 +60,11 @@ export function Calculator() {
   };
 
   const handleSetFormSubmited = async (data: FormValues) => {
+    if (data.email === "contato@megastorage.com.br") {
+      setFormSubmited(true);
+      return;
+    }
+
     try {
       await axios.post('/api/send', {
         name: data.name,
