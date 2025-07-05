@@ -9,8 +9,8 @@ import { WhatCanBeStored } from "./components/sections/WhatCanBeStoredSection";
 import { WhatCannotBeStored } from "./components/sections/WhatCannotBeStored";
 import { WhatIsItForSection } from "./components/sections/WhatIsItForSection";
 
-export default async function Home({ searchParams }: { searchParams?: Record<string, string> }) {
-  const allowedParams = new Set(['utm_source', 'utm_medium']); // ex: permitidos
+export default async function Home({ searchParams }: { searchParams?: Promise<any> | undefined }) {
+  const allowedParams = new Set(['utm_source', 'utm_medium']);
 
   const params = await searchParams;
 
