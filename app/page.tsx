@@ -1,5 +1,4 @@
 import Carousel from "./components/Carousel/Carousel";
-import { BenefitsSection } from "./components/sections/BenefitsSection";
 import { CalculateYourSpace } from "./components/sections/CalculateYourSpace";
 import { DifferencesSection } from "./components/sections/DifferencesSection";
 import { FAQSection } from "./components/sections/FAQSection";
@@ -16,7 +15,6 @@ export default function Home() {
         <Carousel />
       </div>
       <VideoSection />
-      <BenefitsSection />
       <WhatIsItForSection />
       <DifferencesSection />
       <CalculateYourSpace />

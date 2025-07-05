@@ -12,12 +12,6 @@ export function SolutionsDropdown() {
       <DropdownMenu.Portal>
         <DropdownMenu.Content className="w-full flex flex-col bg-white text-base z-30 p-6 rounded-lg shadow-lg border border-primary-900 mt-4">
           <DropdownMenu.Item asChild>
-            <Link href="/#beneficios" className="w-full outline-none hover:bg-foreground hover:text-primary-900 rounded p-2">
-              Benefícios
-            </Link>
-          </DropdownMenu.Item>
-          <DropdownMenu.Separator />
-          <DropdownMenu.Item asChild>
             <Link href="/#vantagens" className="w-full outline-none hover:bg-foreground hover:text-primary-900 rounded p-2">
               Vantagens
             </Link>

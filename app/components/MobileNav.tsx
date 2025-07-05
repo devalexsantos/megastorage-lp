@@ -21,12 +21,6 @@ export function MobileNav() {
           </DropdownMenu.Item>
           <DropdownMenu.Separator />
           <DropdownMenu.Item asChild>
-            <Link href="/#beneficios" className="w-full outline-none hover:bg-foreground hover:text-primary-900 rounded p-2">
-              Benefícios
-            </Link>
-          </DropdownMenu.Item>
-          <DropdownMenu.Separator />
-          <DropdownMenu.Item asChild>
             <Link href="/#vantagens" className="w-full outline-none hover:bg-foreground hover:text-primary-900 rounded p-2">
               Vantagens
             </Link>
