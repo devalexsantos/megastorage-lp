@@ -1,6 +1,5 @@
 import { redirect } from "next/navigation";
 import Carousel from "./components/Carousel/Carousel";
-import { CalculateYourSpace } from "./components/sections/CalculateYourSpace";
 import { DifferencesSection } from "./components/sections/DifferencesSection";
 import { FAQSection } from "./components/sections/FAQSection";
 import { GallerySection } from "./components/sections/GallerySection";
@@ -30,7 +29,6 @@ export default async function Home({ searchParams }: { searchParams?: Promise<st
       <VideoSection />
       <WhatIsItForSection />
       <DifferencesSection />
-      <CalculateYourSpace />
       <WhatCanBeStored />
       <WhatCannotBeStored />
       <GallerySection />

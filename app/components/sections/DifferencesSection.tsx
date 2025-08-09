@@ -33,7 +33,7 @@ export function DifferencesSection() {
 
 
   return (
-    <section id="diferenciais" className="w-full bg-foreground">
+    <section className="w-full bg-foreground">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Diferenciais</Title>
         <SubTitle>Somos o melhor Self Storage em Salvador!</SubTitle>

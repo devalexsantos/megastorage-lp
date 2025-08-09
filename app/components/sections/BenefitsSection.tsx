@@ -1,12 +1,10 @@
 import Image from "next/image";
 import { SubTitle } from "../ui/SubTitle";
 import { Title } from "../ui/Title";
-import { Button } from "../ui/Button";
-import { ArrowRight } from "lucide-react";
 
 export function BenefitsSection() {
   return (
-    <section id="beneficios" className="w-full bg-foreground">
+    <section className="w-full bg-foreground">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Benefícios</Title>
         <SubTitle>Veja como é simples!</SubTitle>
@@ -35,10 +33,6 @@ export function BenefitsSection() {
               Diversos tamanhos de boxes, segurança 24 horas e contrato sem burocracia. Possuímos espaços para grandes estoques ou somente um arquivo. Faça da mega Storage a extensão da sua empresa.
             </p>
           </div>
-        </div>
-
-        <div className="mt-10">
-          <Button label="Calcular Espaço" href="/calculadora" icon={<ArrowRight />} />
         </div>
       </div>
     </section>

@@ -42,7 +42,7 @@ export function WhatIsItForSection() {
 
 
   return (
-    <section id="vantagens" className="w-full bg-white">
+    <section className="w-full bg-white">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Para quem serve</Title>
         <SubTitle>Ideal para o que você precisa!</SubTitle>

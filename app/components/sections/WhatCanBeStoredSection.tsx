@@ -27,7 +27,7 @@ export function WhatCanBeStored() {
 
 
   return (
-    <section id="o-que-pode-ser-armazenado" className="w-full bg-white text-base">
+    <section className="w-full bg-white text-base">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 pt-16 pb-0 px-6">
         <h1 className="text-4xl font-bold text-center text-base">
           O que <span className="text-primary-900">pode</span> ser armazenado em um Self Storage?

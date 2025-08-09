@@ -1,7 +1,6 @@
 import styles from "./FAQSection.module.css";
 import { Title } from "../ui/Title";
-import { Button } from "../ui/Button";
-import { Calculator, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { Accordion } from "radix-ui";
 import { AccordionContent, AccordionItem, AccordionTrigger } from "@radix-ui/react-accordion";
 
@@ -72,7 +71,7 @@ export function FAQSection() {
 
 
   return (
-    <section id="duvidas" className="w-full bg-foreground">
+    <section className="w-full bg-foreground">
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Perguntas Frequentes</Title>
 
@@ -95,10 +94,6 @@ export function FAQSection() {
             </AccordionItem>
           ))}
         </Accordion.Root>
-
-        <div className="mt-8">
-          <Button label="Calcular Espaço" href="/calculadora" icon={<Calculator />} />
-        </div>
       </div>
     </section>
   )

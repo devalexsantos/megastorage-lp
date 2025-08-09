@@ -1,11 +1,10 @@
-import { ArrowRight, KeyRound, Package2, Phone } from "lucide-react";
+import { KeyRound, Package2, Phone } from "lucide-react";
 import { SubTitle } from "../ui/SubTitle";
 import { Title } from "../ui/Title";
-import { Button } from "../ui/Button";
 
 export function VideoSection() {
   return (
-    <section id="como-funciona" className="w-full flex flex-col justify-center items-center gap-4 py-16 px-4">
+    <section className="w-full flex flex-col justify-center items-center gap-4 py-16 px-4">
       <Title>O melhor Self Storage em Salvador!</Title>
       <SubTitle>Assista o vídeo abaixo e veja como funciona</SubTitle>
       <iframe
@@ -35,9 +34,6 @@ export function VideoSection() {
           </span>
           <SubTitle>Armazene, tranque e leve a chave!</SubTitle>
         </div>
-      </div>
-      <div className="mt-6">
-        <Button href="/calculadora" label="Calcular Espaço" icon={<ArrowRight />} />
       </div>
     </section>
   )
